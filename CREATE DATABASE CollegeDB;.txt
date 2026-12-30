@@ -1,0 +1,40 @@
+/*CREATE DATABASE CollegeDB;
+use CollegeDB;*/
+
+/*CREATE TABLE Student (
+student_id INT,
+name VARCHAR(50),
+age INT,
+marks DECIMAL(5,2)
+);*/
+/*INSERT INTO Student (student_id,name,age,marks)
+VALUES
+('001','madhavi','26','25'),
+('002','lakshmi','23','24');*/
+
+/*SELECT * FROM Student;*/
+/*select name,marks from Student;*/
+/*use CollegeDB;*/
+/*SET SQL_SAFE_UPDATES=0;*/
+ -- set.sql_UPDATE = 1;
+
+/*SELECT * FROM Student ;*/
+/*DELETE from student
+WHERE student_id = 001;*/
+/*select * from Student;*/
+/*ALTER TABLE  Student 
+ADD Email VARCHAR(100);*/
+/*SELECT * from Student;*/
+/*ALTER TABLE student
+MODIFY name VARCHAR(50);
+desc Student;*/
+/*ALTER TABLE student
+RENAME COLUMN name TO student_name;
+desc Student;*/
+/*ALTER TABLE student
+DROP COLUMN email;*/
+/*desc Student;*/
+/*TRUNCATE TABLE Student;*/
+/*desc Student;/*
+/*DROP DATABASE CollegeDB;*/
+/*DESC Student;*/
